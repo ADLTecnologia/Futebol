@@ -11,8 +11,8 @@ window.DADOS = {
       "obs": "Janeiro sem jogo"
     }
   ],
-  "ate": "2026-10-20",
-  "geradoEm": "2026-10-21 19:10",
+  "ate": "2026-10-31",
+  "geradoEm": "2026-12-10 11:50",
   "jogadores": [
     {
       "nome": "Andre Neves",
@@ -792,6 +792,27 @@ window.DADOS = {
       "jogador": "Daniel Savi",
       "categoria": "mensalista",
       "descricao": "Daniel Savi"
+    },
+    {
+      "data": "2026-10-22",
+      "valor": -80,
+      "jogador": null,
+      "categoria": "despesa",
+      "descricao": "Campo — Arena Maestro"
+    },
+    {
+      "data": "2026-10-29",
+      "valor": -80,
+      "jogador": null,
+      "categoria": "despesa",
+      "descricao": "Campo — Arena Maestro"
+    },
+    {
+      "data": "2026-10-30",
+      "valor": 12,
+      "jogador": null,
+      "categoria": "nao_identificado",
+      "descricao": "Chales Canions do Br"
     }
   ]
 };
