@@ -12,7 +12,7 @@ window.DADOS = {
     }
   ],
   "ate": "2026-11-30",
-  "geradoEm": "2026-12-10 11:51",
+  "geradoEm": "2026-12-10 11:54",
   "jogadores": [
     {
       "nome": "Andre Neves",
@@ -117,6 +117,11 @@ window.DADOS = {
           "data": "2026-10-21",
           "valor": 38,
           "obs": "repassado para Maravai"
+        },
+        {
+          "data": "2026-10-21",
+          "valor": 12,
+          "obs": "repassado para Time"
         }
       ],
       "pausas": []
