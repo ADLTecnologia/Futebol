@@ -12,7 +12,7 @@ window.DADOS = {
     }
   ],
   "ate": "2026-12-09",
-  "geradoEm": "2026-12-10 11:58",
+  "geradoEm": "2026-12-10 12:02",
   "jogadores": [
     {
       "nome": "Andre Neves",
@@ -112,11 +112,6 @@ window.DADOS = {
           "data": "2026-07-13",
           "valor": 10,
           "obs": "repassado para a carne"
-        },
-        {
-          "data": "2026-10-21",
-          "valor": 50,
-          "obs": "repassado 38,00 Maravai e 12,00 Time"
         }
       ],
       "pausas": []
