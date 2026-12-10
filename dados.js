@@ -12,7 +12,7 @@ window.DADOS = {
     }
   ],
   "ate": "2026-12-09",
-  "geradoEm": "2026-12-10 12:02",
+  "geradoEm": "2026-12-10 12:03",
   "jogadores": [
     {
       "nome": "Andre Neves",
@@ -805,9 +805,9 @@ window.DADOS = {
     {
       "data": "2026-10-30",
       "valor": 12,
-      "jogador": null,
-      "categoria": "nao_identificado",
-      "descricao": "Chales Canions do Br"
+      "jogador": "Otávio Rabello",
+      "categoria": "mensalista",
+      "descricao": "Otávio Rabello"
     },
     {
       "data": "2026-11-05",
