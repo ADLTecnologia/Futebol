@@ -11,8 +11,8 @@ window.DADOS = {
       "obs": "Janeiro sem jogo"
     }
   ],
-  "ate": "2026-10-31",
-  "geradoEm": "2026-12-10 11:50",
+  "ate": "2026-11-30",
+  "geradoEm": "2026-12-10 11:51",
   "jogadores": [
     {
       "nome": "Andre Neves",
@@ -813,6 +813,69 @@ window.DADOS = {
       "jogador": null,
       "categoria": "nao_identificado",
       "descricao": "Chales Canions do Br"
+    },
+    {
+      "data": "2026-11-05",
+      "valor": -160,
+      "jogador": null,
+      "categoria": "despesa",
+      "descricao": "Campo — Arena Maestro"
+    },
+    {
+      "data": "2026-11-10",
+      "valor": 50,
+      "jogador": "Guilherme Zock",
+      "categoria": "mensalista",
+      "descricao": "Guilherme Zock"
+    },
+    {
+      "data": "2026-11-10",
+      "valor": 50,
+      "jogador": "Everton Calvete",
+      "categoria": "mensalista",
+      "descricao": "Everton Calvete"
+    },
+    {
+      "data": "2026-11-11",
+      "valor": 50,
+      "jogador": "Fábio Mandelli",
+      "categoria": "mensalista",
+      "descricao": "Fábio Mandelli"
+    },
+    {
+      "data": "2026-11-11",
+      "valor": 50,
+      "jogador": "Otávio Rabello",
+      "categoria": "mensalista",
+      "descricao": "Otávio Rabello"
+    },
+    {
+      "data": "2026-11-12",
+      "valor": 50,
+      "jogador": "Deivid Espíndola",
+      "categoria": "mensalista",
+      "descricao": "Deivid Espíndola"
+    },
+    {
+      "data": "2026-11-12",
+      "valor": -160,
+      "jogador": null,
+      "categoria": "despesa",
+      "descricao": "Campo — Arena Maestro"
+    },
+    {
+      "data": "2026-11-12",
+      "valor": 160,
+      "jogador": null,
+      "categoria": "nao_identificado",
+      "descricao": "Estorno - Transferência enviada pelo Pix - ARENA MAESTRO - 32.531.438/0001-92 - CCLA DO SUL CATARINENSE Agência: 104 Conta: 1758213-0"
+    },
+    {
+      "data": "2026-11-12",
+      "valor": -160,
+      "jogador": null,
+      "categoria": "despesa",
+      "descricao": "Campo — Arena Maestro"
     }
   ]
 };
