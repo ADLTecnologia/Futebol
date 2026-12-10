@@ -175,7 +175,9 @@ function render(){
     const fim = j.fim && j.fim < ateM ? j.fim : ateM;
     // "descontar": parte de um pix que não era mensalidade (ex.: repasse para a carne)
     const desc = j.descontar || [];
-    let cred = pags.reduce((s,l)=>s+l.valor,0) - desc.reduce((s,d)=>s+d.valor,0);
+    // "creditar": valor pago por fora da conta do time (ex.: acerto direto com ex-jogador)
+    const credFora = j.creditar || [];
+    let cred = pags.reduce((s,l)=>s+l.valor,0) - desc.reduce((s,d)=>s+d.valor,0) + credFora.reduce((s,d)=>s+d.valor,0);
     // "pausas": meses parado (machucado, viagem...) — sem "ate" = pausa ainda em andamento
     const pausas = j.pausas || [];
     const pausaEm = m => pausas.find(p => m >= p.de && (!p.ate || m <= p.ate));
@@ -193,7 +195,7 @@ function render(){
       else if (cred > 0.001){cel[m]={st:'parcial',v:cred};dev+=mens-cred;cred=0}
       else {cel[m]={st:'pend'};dev+=mens}
     }
-    return {j,pags,desc,cel,dev,aberto,cred,pausaAtual};
+    return {j,pags,desc,credFora,cel,dev,aberto,cred,pausaAtual};
   }).sort((a,b)=>a.j.nome.localeCompare(b.j.nome,'pt-BR'));
 
   const ativos = linhas.filter(l=>!l.j.fim);
@@ -220,6 +222,7 @@ function render(){
              : `<span class="sit ok">Em dia</span>`;
     h += `<td>${sit}</td></tr>`;
     let pixs = l.pags.length ? l.pags.map(p=>dataBR(p.data)+' '+brl(p.valor)).join(' · ') : 'Nenhum pix recebido.';
+    if (l.credFora.length) pixs += ' — pago por fora: ' + l.credFora.map(d=>brl(d.valor)+' de '+dataBR(d.data)+(d.obs?' ('+esc(d.obs)+')':'')).join(', ');
     if (l.desc.length) pixs += ' — não conta como mensalidade: ' + l.desc.map(d=>brl(d.valor)+' de '+dataBR(d.data)+(d.obs?' ('+esc(d.obs)+')':'')).join(', ');
     h += `<tr class="det${ex}" data-d="${i}" hidden><td colspan="${cols.length+2}">${pixs}</td></tr>`;
   });
@@ -249,7 +252,7 @@ function render(){
   // Avulsos / não identificados
   const outros = {};
   const obsDe = {}; D.jogadores.forEach(j=>{ if(j.obs) obsDe[j.nome]=j.obs; });
-  L.filter(l=>l.valor>0 && l.categoria!=='mensalista').forEach(l=>{
+  L.filter(l=>l.valor>0 && l.categoria!=='mensalista' && l.categoria!=='estorno').forEach(l=>{
     const k = l.descricao + (l.categoria==='nao_identificado'?' (não identificado)': obsDe[l.jogador]?' ('+obsDe[l.jogador]+')':'');
     (outros[k] = outros[k] || []).push(l);
   });
@@ -272,7 +275,7 @@ function render(){
     acum += e + s;
     blocos.push({m,ls,e,s,saldo:acum});
   });
-  const rot = {mensalista:'mensalidade',avulso:'avulso',nao_identificado:'não identificado'};
+  const rot = {mensalista:'mensalidade',avulso:'avulso',nao_identificado:'não identificado',estorno:'estorno'};
   document.getElementById('movs').innerHTML = blocos.reverse().map((b,i)=>`
     <details class="mes"${i===0?' open':''}>
       <summary><span class="t">${MESX[+b.m.slice(5,7)-1]} ${b.m.slice(0,4)}</span>

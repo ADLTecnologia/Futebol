@@ -12,7 +12,7 @@ window.DADOS = {
     }
   ],
   "ate": "2026-12-09",
-  "geradoEm": "2026-12-10 12:03",
+  "geradoEm": "2026-12-10 12:12",
   "jogadores": [
     {
       "nome": "Andre Neves",
@@ -21,6 +21,7 @@ window.DADOS = {
       "fim": null,
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -36,6 +37,7 @@ window.DADOS = {
           "obs": "repassado para a carne"
         }
       ],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -45,6 +47,7 @@ window.DADOS = {
       "fim": "2026-08",
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -54,6 +57,7 @@ window.DADOS = {
       "fim": null,
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -63,6 +67,7 @@ window.DADOS = {
       "fim": null,
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -72,6 +77,7 @@ window.DADOS = {
       "fim": null,
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -81,6 +87,7 @@ window.DADOS = {
       "fim": "2026-05",
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -90,6 +97,7 @@ window.DADOS = {
       "fim": "2026-09",
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -99,6 +107,7 @@ window.DADOS = {
       "fim": "2026-06",
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -114,6 +123,13 @@ window.DADOS = {
           "obs": "repassado para a carne"
         }
       ],
+      "creditar": [
+        {
+          "data": "2026-10-30",
+          "valor": 38,
+          "obs": "pago direto ao Eduardo Maravai (acerto do time)"
+        }
+      ],
       "pausas": []
     },
     {
@@ -123,6 +139,7 @@ window.DADOS = {
       "fim": null,
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -132,6 +149,7 @@ window.DADOS = {
       "fim": null,
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -141,6 +159,7 @@ window.DADOS = {
       "fim": null,
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": [
         {
           "de": "2026-06",
@@ -155,6 +174,7 @@ window.DADOS = {
       "fim": "2026-05",
       "obs": null,
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -164,6 +184,7 @@ window.DADOS = {
       "fim": null,
       "obs": "convidado",
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -173,6 +194,7 @@ window.DADOS = {
       "fim": null,
       "obs": "goleiro",
       "descontar": [],
+      "creditar": [],
       "pausas": []
     },
     {
@@ -182,6 +204,7 @@ window.DADOS = {
       "fim": null,
       "obs": "goleiro",
       "descontar": [],
+      "creditar": [],
       "pausas": []
     }
   ],
@@ -862,8 +885,8 @@ window.DADOS = {
       "data": "2026-11-12",
       "valor": 160,
       "jogador": null,
-      "categoria": "nao_identificado",
-      "descricao": "Estorno - Transferência enviada pelo Pix - ARENA MAESTRO - 32.531.438/0001-92 - CCLA DO SUL CATARINENSE Agência: 104 Conta: 1758213-0"
+      "categoria": "estorno",
+      "descricao": "Estorno - Campo — Arena Maestro"
     },
     {
       "data": "2026-11-12",
