@@ -11,8 +11,8 @@ window.DADOS = {
       "obs": "Janeiro sem jogo"
     }
   ],
-  "ate": "2026-11-30",
-  "geradoEm": "2026-12-10 11:56",
+  "ate": "2026-12-09",
+  "geradoEm": "2026-12-10 11:58",
   "jogadores": [
     {
       "nome": "Andre Neves",
@@ -876,6 +876,20 @@ window.DADOS = {
       "jogador": null,
       "categoria": "despesa",
       "descricao": "Campo — Arena Maestro"
+    },
+    {
+      "data": "2026-12-09",
+      "valor": 50,
+      "jogador": "Valdoir Savi",
+      "categoria": "mensalista",
+      "descricao": "Valdoir Savi"
+    },
+    {
+      "data": "2026-12-09",
+      "valor": 50,
+      "jogador": "Valdoir Savi",
+      "categoria": "mensalista",
+      "descricao": "Valdoir Savi"
     }
   ]
 };
